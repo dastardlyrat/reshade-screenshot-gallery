@@ -1,3 +1,5 @@
+# Curated ReShade Game Screenshot Gallery
+
 # Selected ReShade Screenshots
 
 A public preview gallery of 99 hand-picked game screenshots across nine identified game groupings and one image whose game source remains unconfirmed. The repository contains optimized collage previews and structured catalog metadata.
